@@ -1,1 +1,0 @@
-Gocloud Architecture
